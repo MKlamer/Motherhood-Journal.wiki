@@ -1,4 +1,4 @@
-## Sample Digital Dissertations: 
+## Sample Digital/Alternative Dissertations: 
 * [Dr. Amanda Visconti](http://dr.amandavisconti.com/), English - U Maryland, 2015
 * [Dr. Alex Galarza](http://futbol.matrix.msu.edu/chapters/4E-1F8-1/), History - MSU, 2017?
 * [Dr. Nick Sousanis](http://spinweaveandcut.com/unflattening/), Education, Teacher's College, Columbia Uniersity, 2014
