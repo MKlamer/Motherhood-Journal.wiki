@@ -1,8 +1,8 @@
-Welcome to the Motherhood-Journal wiki! 
+## Welcome to the Motherhood-Journal wiki! 
 
 This is a central place to view progress on the dissertation. 
 
-Navigating in the GitHub Repository: 
+# Navigating in the GitHub Repository: 
 
 By clicking on the "Code" tab above, you can view the code in progress for the project. There are multiple files here, including early drafts of the XML and my ODD file. The "Issues" and "Pull Requests" tabs are used for updating and merging changes to the code. "Issues" is also a place for weighing in with suggestion about ongoing work on the coding aspect of the project. 
 
