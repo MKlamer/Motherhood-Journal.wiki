@@ -4,3 +4,4 @@
 
 ## Articles about Digital Dissertations: 
 ["The Dissertation Can No Longer Be Defended."](https://www.chronicle.com/article/The-Dissertation-Can-No-Longer/137215) _Chronicle of Higher Education_, 2013.
+["PhDs embrace digital dissertations. Job market may not." ](http://go.galegroup.com.proxy2.cl.msu.edu.proxy1.cl.msu.edu/ps/retrieve.do?tabID=T002&resultListType=RESULT_LIST&searchResultsType=SingleTab&searchType=AdvancedSearchForm&currentPosition=7&docId=GALE%7CA447030828&docType=Article&sort=Relevance&contentSegment=&prodId=AONE&contentSet=GALE%7CA447030828&searchId=R1&userGroupName=msu_main&inPS=true) _Chronicle of Higher Education_, 2016
