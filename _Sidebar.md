@@ -1,4 +1,4 @@
-##Documents and Resources:##
+## Documents & Resources: 
 
 Proposal Documents: 
 
