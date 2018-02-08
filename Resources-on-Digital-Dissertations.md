@@ -4,6 +4,7 @@
 * [Dr. Nick Sousanis](http://spinweaveandcut.com/unflattening/), Education, Teacher's College, Columbia Uniersity, 2014
 
 ## Resources
+* [RIDE Criteria for Reviewing Digital Editions](http://ride.i-d-e.de/reviewers/catalogue-criteria-for-reviewing-digital-editions-and-resources/)
 * [Amanda Visconti's Zotero Bibliograpy of DH & Digital Dissertation Sources](https://www.zotero.org/amandavisconti/items/collectionKey/V9DA47T7)
 
 ## Articles about Digital Dissertations: 
