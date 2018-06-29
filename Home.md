@@ -10,4 +10,7 @@ If you click on the "Pages" tab on the right, there are other pages I've include
 
 By clicking on the "Code" tab above, you can view the code in progress for the project. There are multiple files here, including early drafts of the XML and my ODD file. The "Issues" and "Pull Requests" tabs are used for updating and merging changes to the code. "Issues" is also a place for weighing in with suggestion about ongoing work on the coding aspect of the project. You can see places where I'm asking for feedback here, and complications I have yet to work out. 
 
+**Gaskell_diary_draftB.xml**
+When in the "code" tab, click on the file: Gaskell_diary_draftB.xml. This file is the central code for my project. (Drafts A & C were early attempts to fix errors when I first set up GitHub.) If you select the file and click "
+
 The "Projects" tab is a Kanban-style project board; this helps to visualize the workflow of the dissertation. To-dos are organized in "cards" that can be moved between lists according to their state of completion. In a collaborative environment, cards can be assigned to individuals for completion, but here they are simply to keep everyone aware of what stage I'm at in the project. I'll place links in the sidebar to documents related to the project. I can also create additional pages to show the status of the written pieces of the dissertation as they are completed. 
