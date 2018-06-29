@@ -15,10 +15,10 @@ By clicking on the "Code" tab above, you can view the code in progress for the p
 When in the "code" tab, click on the file: Gaskell_diary_draftB.xml. This file is the central code for my project. (Drafts A & C were early attempts to fix errors when I first set up GitHub.) If you select the file and click "history" on the upper right, it will give you a breakdown of all the "commits" I've made on this file. I connect each commit (basically sending the updated file to the repository) with a message that states what I was working on or what changes were made. This is a good way to get a sense of the time I've spent on the encoding. 
 
 ### Issues
-The "Issues" and "Pull Requests" tabs are used for updating and merging changes to the code. "Issues" is also a place for weighing in with suggestion about ongoing work on the coding aspect of the project. You can see places where I'm asking for feedback here, and complications I have yet to work out. 
+The "Issues" and "Pull Requests" tabs are used for updating and merging changes to the code. "Issues" is also a place for weighing in with suggestions about ongoing work on the coding aspect of the project. You can see places where I'm asking for feedback here, and complications I have yet to work out. 
 
 ### Projects
-The "Projects" tab is a Kanban-style project board; this helps to visualize the workflow of the dissertation. To-dos are organized in "cards" that can be moved between lists according to their state of completion. In a collaborative environment, cards can be assigned to individuals for completion, but here they are simply to keep everyone aware of what stage I'm at in the project. I'll place links in the sidebar to documents related to the project. I can also create additional pages to show the status of the written pieces of the dissertation as they are completed. 
+The "Projects" tab is a Kanban-style project board; this helps to visualize the workflow of the dissertation. To-dos are organized in "cards" that can be moved between lists according to their state of completion. In a collaborative environment, cards can be assigned to individuals for completion, but here they are simply to keep everyone aware of what stage I'm at in the project. 
 
 ### Wiki
 I've included links to documents, updates, and important files here. I've also included writing about the project. 
