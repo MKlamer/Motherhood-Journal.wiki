@@ -11,7 +11,7 @@ If you click on the "Pages" tab on the right, there are other pages I've include
 ### Code
 By clicking on the "Code" tab above, you can view the code in progress for the project. There are multiple files here, including early drafts of the XML and my ODD file. 
 
-### **Gaskell_diary_draftB.xml**
+_### **Gaskell_diary_draftB.xml**_
 When in the "code" tab, click on the file: Gaskell_diary_draftB.xml. This file is the central code for my project. (Drafts A & C were early attempts to fix errors when I first set up GitHub.) If you select the file and click "history" on the upper right, it will give you a breakdown of all the "commits" I've made on this file. I connect each commit (basically sending the updated file to the repository) with a message that states what I was working on or what changes were made. This is a good way to get a sense of the time I've spent on the encoding. 
 
 ### Issues
