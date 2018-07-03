@@ -14,6 +14,7 @@ Collection and control has been a challenge, particularly for a solo project. Cu
 * List of issues encountered in code (this is doubled on the project board in github)
 * Lists (entitled "novel notes" "letter notes") of ways in which motherhood appears in Gaskell's other writing
 * An XML list (the "pi" or "personography index") of named entities (people, places or texts) which appear in the diary
+
 After the institute, it became clear that one way the project could improve is by creating a better tracking system for the manuscript images. I am in the process of gradually copying and renaming the image files with a naming system that identifies each image by entry and page number throughout the diary. I will also merge these file names into a google sheet that identifies each image, and which I can later use to track / link these images with the higher-quality copies I plan to obtain for the site itself. 
 
 The annotations sessions were very instructive. At this point, I am planning to create primarily digital notes through encoding in oXygen, which will be ideally a hover-able point in the text supported by embedded notes or information drawn from the personography index. The digital format eliminates the need to choose between footnotes and endnotes, although I hope to create both an annotated view and a simplified, unmarked reading view for the ease of visitors to the site. I am intrigued by the idea of using a wireframe to plot out the site; depending on the learning curve, I would enjoy the opportunity to try this. 
